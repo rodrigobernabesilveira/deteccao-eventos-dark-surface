@@ -1,0 +1,11 @@
+pandas
+scikit-learn
+numpy
+matplotlib
+spacy
+nltk
+beautifulsoup4
+Unidecode
+summa
+sentence-transformers
+lightgbm
